@@ -64,7 +64,8 @@ public class RegelKafkaMapperTest
    @DisplayName("FRALL-FR-06.2: Ett regelanrop utan aktivitetId är felaktigt")
    public void should_reject_request_without_aktivitet_id()
    {
-      var payload = newRegelRequestMessagePayload(UUID.randomUUID().toString(), null, "regel-requests");
+      var payload = newRegelRequestMessagePayload(UUID.randomUUID().toString(), null, "regel-requests",
+            RegelTestData.HANDLAGGNING_INSTANCE_BASE_URL);
       payload.getData().setProcessvyUrl("/process/vah");
 
       assertThrows(RuntimeException.class, () -> mapper.toRegelDataRequest(payload));
