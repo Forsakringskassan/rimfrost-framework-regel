@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-framework-regel.
 
+## 1.7.1 (2026-11-30)
+
+### Bug Fixes
+
+-  update test helpers to support per-request handlaggningInstanceBaseUrl ([f4210](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/f421032e00561e0) Ulf Slunga)  
+
 ## 1.7.0 (2026-11-27)
 
 ### Features
