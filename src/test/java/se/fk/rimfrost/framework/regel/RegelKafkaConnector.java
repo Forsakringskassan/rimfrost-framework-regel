@@ -39,13 +39,15 @@ public class RegelKafkaConnector extends KafkaConnector
    }
 
    /**
-   * Sends a Regel request message for the provided handläggning identifier.
+   * Sends a Regel request message for the provided base URL and handläggning identifier.
    *
-   * @param handlaggningId identifier for the case being processed
+   * @param handlaggningInstanceBaseUrl per-request base URL of the target handläggning instance
+   * @param handlaggningId              identifier for the case being processed
    */
-   public void sendRegelRequest(String handlaggningId)
+   public void sendRegelRequest(String handlaggningInstanceBaseUrl, String handlaggningId)
    {
-      var payload = RegelTestData.newRegelRequestMessagePayload(handlaggningId);
+      var payload = RegelTestData.newRegelRequestMessagePayload(
+            handlaggningId, RegelTestData.DEFAULT_AKTIVITET_ID, regelRequestsChannel, handlaggningInstanceBaseUrl);
       inMemoryConnector.source(regelRequestsChannel).send(payload);
    }
 
