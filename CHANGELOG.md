@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-framework-regel.
 
+## 1.7.2 (2026-12-03)
+
+### Bug Fixes
+
+-  Bump rimfrost-framework-regel-asyncapi to 2.0.0 ([5a1f5](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/5a1f5c10cd24938) Lars Persson)  
+
 ## 1.7.1 (2026-11-30)
 
 ### Bug Fixes
