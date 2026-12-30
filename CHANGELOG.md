@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-framework-regel.
 
+## 1.8.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-handlaggning-adapter to 2.1.0, rimfrost-framework-referensdata-interface to 1.2.0, rimfrost-framework-sid-adapter to 0.1.0 ([3dab6](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/3dab6a3cdfd5f4a) Ulf Slunga)  
+
 ## 1.8.0 (2026-12-29)
 
 ### Features
