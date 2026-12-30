@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-framework-regel.
 
+## 1.8.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([9e836](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/9e836c66d07a393) Ulf Slunga)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([5c6c7](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/5c6c7867623a656) renovate[bot])  
+- update dependency org.awaitility:awaitility to v4.4.0 ([da138](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/da13817e5cacc1f) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([484c6](https://github.com/Forsakringskassan/rimfrost-framework-regel/commit/484c68e775cc73b) renovate[bot])  
 ## 1.7.2 (2026-12-03)
 
 ### Bug Fixes
