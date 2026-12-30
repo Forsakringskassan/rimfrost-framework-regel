@@ -48,7 +48,7 @@
     <dependency>
       <groupId>se.fk.rimfrost.framework.handlaggning</groupId>
       <artifactId>rimfrost-framework-handlaggning-adapter</artifactId>
-      <version>2.0.0</version>
+      <version>2.1.0</version>
     </dependency>
     <dependency>
       <groupId>se.fk.rimfrost.framework.regel.error</groupId>
@@ -58,12 +58,12 @@
     <dependency>
       <groupId>se.fk.rimfrost.framework.referensdata</groupId>
       <artifactId>rimfrost-framework-referensdata-interface</artifactId>
-      <version>1.1.1</version>
+      <version>1.2.0</version>
     </dependency>
     <dependency>
       <groupId>se.fk.rimfrost.framework.sid</groupId>
       <artifactId>rimfrost-framework-sid-adapter</artifactId>
-      <version>0.0.4</version>
+      <version>0.1.0</version>
     </dependency>
     <dependency>
       <groupId>se.fk.maven</groupId>
